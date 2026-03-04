@@ -1,0 +1,8 @@
+{
+  "name": "plugin-dev-demo",
+  "version": "0.1.0",
+  "description": "Demo skeleton for Claude Code plugin development",
+  "author": {
+    "name": "blue119"
+  }
+}
